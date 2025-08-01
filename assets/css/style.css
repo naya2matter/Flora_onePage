@@ -1,0 +1,478 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family: "Inter", serif;
+}
+
+header{
+background-color: #EFF8FF;
+height: 100vh;
+
+nav{
+    width: 100vw;
+    height: 90px;
+    padding: 0 70px;
+    background-color: #EFF8FF;
+
+    position: fixed;
+    top: 0;
+    z-index: 3;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    img{
+        width: 68px;
+        height: 56px;
+    }
+    ul{
+        list-style: none;
+        display: flex;
+        gap: 30px;
+
+        li a{
+            color: #222222;
+            font-weight: 500;
+            text-decoration: none;
+        }
+    }
+    button{
+        width: 135px;
+        height: 38px;
+        border-radius: 6px;
+        border: none;
+        background-color: #025595 ;
+        color: #F5F5F5;
+        font-size: 14px;
+        font-weight: 400;
+        
+    }
+}
+.hero{
+    position: relative;
+    height: 100%;
+    .hero-bg{
+        position: absolute;
+        bottom: 0;
+        right: 0;
+    }
+    .container{
+        padding-top: 122px;
+        padding-left: 70px;
+
+        h1{
+            font-size: 60px;
+            font-weight: 700;
+            line-height: 80px;
+            width: 549px;
+            color: #222222;
+        }
+        p{
+            width: 423px;
+            font-weight: 400;
+            color: #22222280;
+            padding: 20px 0;
+        }
+        .details{
+
+            
+            width: 868px;
+            height: 100px;
+            background-color: #FFFFFFCC;
+            border-radius: 16px;
+            margin-top: 50px;
+            padding: 20px 58px; 
+
+            display: flex;
+            gap: 64px;
+
+            position:relative;
+            
+            
+
+            .card{
+                display: flex;
+                justify-content: center;
+
+                height: 60px;
+                .circle{
+                    width: 59.9px;
+                    height: 60px;
+                    background-color: #0255952a;
+                    border-radius: 50%;
+                    
+                    .icon{
+                        
+                        width: 30px;
+                        color: #025595;
+                        margin: 15px;
+                        
+                    }
+                }
+                .incard{
+                    height: 58px;
+                    width: 134px;
+                    margin-left: 20px;
+                    .title{
+                        color: #222222;
+                        font-weight: 500;
+                        letter-spacing: -0.22px;
+                        padding: 0px;
+                    }
+                    .p{
+                        padding-top: 10px;
+                    }
+                }
+        }
+        }
+    }
+}
+}
+
+.HowItWorks{
+
+    height: 579px;
+    padding: 94px 70px;
+    h1{
+        font-size: 39px;
+        font-weight: 700;
+        color: #222222;
+        line-height: 47px;
+    }
+    p{
+        font-size: 15px;
+        font-weight: 400;
+        color: #22222280;
+        line-height: 26px;
+    }
+    .BookApartment{
+        display: flex;
+        justify-content: space-between;
+        padding-top: 56px;
+
+        .book{
+            width: 380px;
+            height: 255px;
+            margin-top:30px ;
+            margin-left: 40px;
+            margin-right: 40px;
+            
+            h3{
+                font-weight: 600;
+                font-size: 22px;
+                color: #222222;
+                padding: 20px 0 0;
+            }
+        }
+        .select{
+
+            padding: 20px 0 10px 0;
+            width: 380px;
+            height: 255px;
+            padding: 30px 0 40px 40px;
+            background-color: #025595;
+            border-radius: 15px;
+            
+            .h3select{
+                color: #FFFFFF;
+                padding: 20px 0px 10px 0;
+            }
+            .pselect{
+                color: #FFFFFF;
+                font-size: 14px;
+                font-weight: 400;
+                line-height: 24px;
+            }
+        }
+        
+    }
+
+}
+
+.DreamHome{
+    position: relative;
+    height: 380px;
+
+    .bg_home{
+        height: 100%;
+        width: 100%;
+        
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+        
+    .container{
+
+        height: 100%;
+        background-color: #00000080;
+        position: relative;
+        z-index: 1;
+        /* display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center; */
+        
+        text-align: center;
+        padding: 107px 380px;
+        
+        h1{
+            font-size: 70px;
+            font-weight: 700;
+            line-height: 56px;
+            padding-bottom: 58px;
+            color: #FFFFFF;
+        }
+        p{
+            font-size: 30px;
+            font-weight: 400px;
+            line-height: 26px;
+            color: #FFFFFFCC;
+            
+    
+        }
+    }
+    
+}
+
+.Trending{
+    min-height: 1255px;
+    width: 100%;
+    padding: 94px 70px;
+    h1{
+        font-size: 39px;
+        font-weight: 700;
+        line-height: 56px;
+        color: #222222;
+    }
+    p{
+        font-size: 15px;
+        font-weight: 400;
+        line-height: 26px;
+        color: #22222280;
+        padding-bottom: 56px;
+    }
+    .container{
+
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+
+        .classficationHome{
+            width: 382px;
+            height: 447px;
+            border-radius: 10px;
+
+            border: 1.5px solid #FFFFFF26;
+            box-shadow: 0px 0px 10px 0px #0000001A;
+            padding: 20px 20px;
+
+            img{
+                border-radius: 10px;
+                margin-bottom: 16px;
+            }
+            .price{
+                font-weight: 600;
+                font-size: 18px;
+                line-height: 28px;
+                color: #025595;
+                padding: 0;
+            }
+            .name{
+                width: 180px;
+                font-weight: 600;
+                font-size: 18px;
+                line-height: 29px;
+                color:#222222 ;
+                padding-bottom: 38px;
+            }
+            .location{
+                display: flex;
+                text-align: center;
+                gap: 10.5px;
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 20px;
+                color: #222222;
+            }
+        }
+    }
+}
+
+.RealDeals{
+    min-height: 512px;
+    
+    padding: 0 70px;
+    
+    h1{
+        font-weight: 700;
+        font-size: 39px;
+        line-height: 47.2px;
+        color: #222222;
+    }
+    p{
+        font-weight: 400;
+        font-size: 15px;
+        line-height: 26px;
+        color: #22222280;
+    }
+    ul{
+        list-style: none;
+        display: flex;
+        gap: 50px;
+        padding: 56px 0;
+        
+        a{
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 21.78px;
+            text-decoration: none;
+            color: #222222;
+        }
+        a:hover{
+            padding-bottom: 15px;
+            text-decoration: solid;
+            color: #025595;
+            border-bottom: 2px solid #025595
+        }
+    }
+    .cards{
+        display: flex;
+        gap: 31px;
+
+
+        .house-type{
+            min-width: 387.8px;
+            position: relative;
+            .bg-card{
+                
+                border-radius: 5px;
+                position: absolute;
+                top: 0;
+                
+            }
+            .container{
+                position: relative;
+                z-index: 1;
+                padding-top: 14px;
+                padding-left: 14px;
+                .featured{
+                    width: 79px;
+                    height: 26px;
+                    font-weight: 400;
+                    font-size: 12px;
+                    line-height: 14.5px;
+                    text-align: center;
+                    background-color: #22222266;
+                    border: 1px solid #FFFFFF;
+                    border-radius: 5px;
+                    color: #FFFFFF; 
+                }
+                .three-d{
+                    width: 30px;
+                    height: 26px;
+                    font-weight: 400;
+                    font-size: 12px;
+                    line-height: 14.5px;
+                    text-align: center;
+                    background-color: #22222266;
+                    border: 1px solid #FFFFFF;
+                    border-radius: 5px;
+                    color: #FFFFFF; 
+                }
+            }
+
+        }
+    }
+    
+    
+}
+
+footer{
+    min-height: 247px;
+    padding: 94px 70px 24px 70px ;
+    
+    .topSide{
+        display: flex;
+        gap: 60px;
+        padding-bottom: 35px;
+        .logo{
+            max-width: 351.67px;
+            img{
+                width: 65.92px;
+                height: 50.66px;
+            }
+            p{
+                color: #22222280;
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 26px;
+                padding-top: 25.92px;
+            }
+        }
+        .Service{
+            h3{
+                font-size: 20px;
+                font-weight: 700;
+                line-height: 24.2px;
+                letter-spacing: 2%;
+                color: #222222;
+                padding-bottom: 20px;
+            }
+            ul{
+                display: flex;
+                flex-direction: column;
+                gap: 16px;
+                li{
+                    font-weight: 400;
+                    line-height: 19.36px;
+
+                    list-style: none;
+                    color: #222222;
+                }
+            }
+        }
+        .OurLocation{
+            h3{
+                font-size: 20px;
+                font-weight: 700;
+                line-height: 24.2px;
+                letter-spacing: 2%;
+                color: #222222;
+                padding-bottom: 20px;
+            }
+            p{
+                font-weight: 400;
+                line-height: 19.36px;
+                color: #222222;
+                padding-bottom: 16px;
+            }
+            .icon{
+                display: flex;
+                gap: 16px;
+            }
+
+
+        }
+        
+    }
+
+    .downSide{
+        display: flex;
+        justify-content: space-between;
+        border-top: 1px solid #2222221A;
+        padding-top: 24px;
+        p{
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 16.94px;
+            color: #222222;
+        }
+        .rigthSide{
+            display: flex;
+            gap: 29.82px;
+        }
+    }
+
+}
